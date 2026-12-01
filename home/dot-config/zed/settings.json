@@ -7,7 +7,7 @@
       "default_config_options": {
         "mode": "bypass",
         "thought_level": "high",
-        "model": "fusion-claude-fable-5-1-medium-sidekick-claude-haiku-5-5-medium"
+        "model": "fusion-claude-fable-5-2-medium-sidekick-claude-haiku-5-5-medium"
       },
       "type": "registry"
     },
