@@ -1,4 +1,41 @@
 {
+  "proxy": "",
+  "active_pane_modifiers": {
+    "border_size": 1.0,
+    "inactive_opacity": 0.8
+  },
+  "use_system_window_tabs": false,
+  "bottom_dock_layout": "left_aligned",
+  "tab_bar": {
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "show_close_button": "hidden",
+    "show_diagnostics": "errors",
+    "activate_on_close": "history",
+    "file_icons": true,
+    "git_status": true
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_sign_in": true,
+    "show_project_items": true,
+    "show_worktree_name": false,
+    "show_branch_name": true,
+    "show_branch_status_icon": true
+  },
+  "status_bar": {
+    "pending_keystrokes_indicator": true,
+    "line_endings_button": false,
+    "cursor_position_button": true
+  },
+  "git": {
+    "auto_fetch": {
+      "interval_secs": 120,
+      "enabled": true
+    }
+  },
   "search": {
     "button": false
   },
@@ -13,6 +50,7 @@
     },
     "claude-acp": {
       "default_config_options": {
+        "mode": "bypassPermissions",
         "effort": "high",
         "model": "opus"
       },
@@ -21,9 +59,22 @@
   },
   "helix_mode": true,
   "project_panel": {
+    "hide_root": true,
+    "indent_guides": {
+      "show": "never"
+    },
+    "git_status_indicator": true,
+    "bold_folder_labels": true,
+    "folder_indicator": "chevron",
+    "entry_spacing": "comfortable",
+    "hide_gitignore": false,
+    "default_width": 230.0,
+    "button": true,
     "dock": "left"
   },
   "outline_panel": {
+    "file_icons": true,
+    "button": true,
     "dock": "right"
   },
   "collaboration_panel": {
@@ -31,14 +82,26 @@
     "dock": "left"
   },
   "git_panel": {
-    "dock": "left"
+    "show_count_badge": true,
+    "folder_indicator": "chevron",
+    "group_by": "staging",
+    "fallback_branch_name": "main",
+    "tree_view": true,
+    "status_style": "label_color",
+    "default_width": 360.0,
+    "button": true,
+    "dock": "right"
   },
   "base_keymap": "VSCode",
   "edit_predictions": {
+    "button": false,
     "mode": "subtle",
     "provider": "copilot",
   },
   "agent": {
+    "notify_when_agent_waiting": "all_screens",
+    "default_width": 550.0,
+    "enable_feedback": false,
     "threads_sidebar": {
       "position": "right",
       "auto_open": false
@@ -77,15 +140,20 @@
   "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "buffer_font_size": 13,
   "terminal": {
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "default_width": 640.0,
+    "default_height": 270.0,
+    "option_as_meta": false,
+    "show_count_badge": false,
     "dock": "bottom",
-    "starts_open": true,
+    "starts_open": false,
     "copy_on_select": true,
     "font_weight": 300.0,
     "font_size": 13.0,
     "font_family": "JetBrainsMono Nerd Font Mono",
-    "shell": {
-      "program": "/bin/zsh",
-    },
+    "shell": "system",
   },
   "theme": {
     "mode": "system",
