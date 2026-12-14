@@ -1,4 +1,7 @@
 {
+  "debugger": {
+    "button": false
+  },
   "proxy": "",
   "active_pane_modifiers": {
     "border_size": 1.0,
@@ -21,7 +24,7 @@
     "show_menus": false,
     "show_sign_in": true,
     "show_project_items": true,
-    "show_worktree_name": false,
+    "show_worktree_name": true,
     "show_branch_name": true,
     "show_branch_status_icon": true
   },
@@ -90,7 +93,7 @@
     "status_style": "label_color",
     "default_width": 360.0,
     "button": true,
-    "dock": "right"
+    "dock": "left"
   },
   "base_keymap": "VSCode",
   "edit_predictions": {
