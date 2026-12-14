@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# obsidian scratchpad for aerospace: toggle | autohide
+
+AERO=/opt/homebrew/bin/aerospace
+BUNDLE=md.obsidian
+VAULT=chisano
+HIDDEN=scratch
+
+# query workspace, focused window and vault window
+state() {
+    id='' wsf='' fid='' fapp='' cur=''
+    while IFS=$'\t' read -r tag a b c d; do
+        case "$tag" in
+        W) cur=$a ;;
+        F) fid=$a fapp=$b ;;
+        V) [ -z "$id" ] && [[ "$d" == *" - $VAULT - Obsidian"* ]] && id=$a wsf=$c ;;
+        esac
+    done < <("$AERO" eval "list-workspaces --focused --format W%{tab}%{workspace}; \
+list-windows --focused --format F%{tab}%{window-id}%{tab}%{app-bundle-id}; \
+list-windows --monitor all --app-bundle-id $BUNDLE --format V%{tab}%{window-id}%{tab}%{workspace}%{tab}%{workspace-is-focused}%{tab}%{window-title}")
+}
+state
+
+case "$1" in
+toggle)
+    # hide if focused
+    if [ -n "$id" ] && [ "$id" = "$fid" ]; then
+        "$AERO" move-node-to-workspace --window-id "$id" "$HIDDEN"
+        exit
+    fi
+    target=$cur
+    # launch if no window, then wait
+    if [ -z "$id" ]; then
+        /usr/bin/open "obsidian://open?vault=$VAULT"
+        for _ in {1..50}; do
+            /bin/sleep 0.1
+            state
+            [ -n "$id" ] && break
+        done
+    fi
+    # show on focused workspace
+    [ -n "$id" ] || exit 1
+    # "$AERO" layout --window-id "$id" floating
+    "$AERO" eval "move-node-to-workspace --window-id $id $target; focus --window-id $id"
+    ;;
+autohide)
+    # hide when another app takes focus in same workspace
+    if [ -n "$id" ] && [ "$wsf" = true ] && [ -n "$fid" ] && [ "$fapp" != "$BUNDLE" ]; then
+        "$AERO" move-node-to-workspace --window-id "$id" "$HIDDEN"
+    fi
+    ;;
+esac
