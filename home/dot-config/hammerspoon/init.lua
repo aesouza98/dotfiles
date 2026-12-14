@@ -1,4 +1,4 @@
-require("obsidian_scratchpad")
+-- require("obsidian_scratchpad")
 
 -- require("caffeine")
 -- require("hs.ipc") -- enables the `hs` command line tool
