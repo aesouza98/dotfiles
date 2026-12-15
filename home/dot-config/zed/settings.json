@@ -64,7 +64,7 @@
   "project_panel": {
     "hide_root": true,
     "indent_guides": {
-      "show": "never"
+      "show": "always"
     },
     "git_status_indicator": true,
     "bold_folder_labels": true,
