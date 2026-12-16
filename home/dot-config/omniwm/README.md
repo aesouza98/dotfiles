@@ -79,5 +79,5 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 - `Option+1..0` e `Option+Tab` ficam em `init.luau`: eles escondem o scratchpad aberto antes de trocar de workspace. Em `settings.luau` esses IDs ficam `Unassigned`. Troca pela barra ou pela palette nao esconde o scratchpad.
 - `Option+N` no workspace atual volta ao anterior (feito em `init.luau`).
 - `Option+Setas` fica livre para navegar por palavras no texto. `Right Option+C` digita a cedilha: o atalho de centralizar usa so o Option esquerdo.
-- Gaps iguais ao Niri: `gaps.size = 5`, `gaps.outer` = 5 nos quatro lados, `niri.edgeGaps = false`, `gaps.fullscreenUsesOuterGaps = true`. Com `edgeGaps = true` a borda soma o gap externo e o interno.
+- Gaps iguais ao Niri: `gaps.size = 5`, `gaps.outer` = 5 em `left`, `right` e `bottom` e 35 em `top` (30 da barra de menus do macOS, que o OmniWM desconta, + 5), `niri.edgeGaps = false`, `gaps.fullscreenUsesOuterGaps = true`. Com `edgeGaps = true` a borda soma o gap externo e o interno.
 - Widgets em `shell/widgets/` substituem os de `shell/default/` e nao recebem as atualizacoes do app.
