@@ -83,3 +83,12 @@ home/dot-config/tmux/tmux.conf.bak
 
 # hammerspoon spoons (third-party, git clones)
 home/dot-config/hammerspoon/Spoons/
+
+# ~/.config/omniwm: generated and app-managed files
+home/dot-config/omniwm/omniwm-config.d.luau
+home/dot-config/omniwm/.backups/
+home/dot-config/omniwm/.install-*
+home/dot-config/omniwm/shell/omniwm.d.luau
+home/dot-config/omniwm/shell/default/
+home/dot-config/omniwm/shell/.backups/
+home/dot-config/omniwm/flex/.backups/
