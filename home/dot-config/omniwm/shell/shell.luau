@@ -25,6 +25,9 @@ return {
                 transparentBackground = false,
                 showItemBackgrounds = false,
                 solidBlackBackground = false,
+                height = 30,
+                fullWidth = true,
+                windowLevel = "status",
             },
             widgets = {
                 ["active-window"] = {
