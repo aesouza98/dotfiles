@@ -119,7 +119,7 @@
   {
     "context": "Workspace",
     "bindings": {
-      "alt-shift-s": "multi_workspace::ToggleWorkspaceSidebar"
+      "alt-?": "multi_workspace::ToggleWorkspaceSidebar"
     }
   },
   {
