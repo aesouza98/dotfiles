@@ -3,7 +3,7 @@ return {
         default = {
             theme = "flexoki",
             center = {
-                "media",
+                "clock",
                 "weather",
             },
             leading = {
@@ -12,13 +12,14 @@ return {
                 "workspaces",
             },
             trailing = {
+                "media",
                 "notifications",
-                "omniwm",
-                "volume",
-                "wifi",
-                "battery-details",
                 "control-center",
-                "clock",
+                "omniwm",
+                "wifi",
+                "bluetooth",
+                "volume",
+                "battery-details",
             },
             workspaceBar = {
                 transparentBackground = false,
