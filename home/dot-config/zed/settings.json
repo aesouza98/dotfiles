@@ -87,7 +87,7 @@
   "git_panel": {
     "show_count_badge": true,
     "folder_indicator": "chevron",
-    "group_by": "staging",
+    "group_by": "none",
     "fallback_branch_name": "main",
     "tree_view": true,
     "status_style": "label_color",
@@ -102,6 +102,11 @@
     "provider": "copilot",
   },
   "agent": {
+    "show_turn_stats": false,
+    "play_sound_when_agent_done": "always",
+    "thinking_display": "always_collapsed",
+    "expand_edit_card": false,
+    "expand_terminal_card": false,
     "notify_when_agent_waiting": "all_screens",
     "default_width": 550.0,
     "enable_feedback": false,
