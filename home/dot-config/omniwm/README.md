@@ -8,6 +8,7 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 - `init.luau` - atalhos e eventos com codigo (workspace para o outro monitor, janela para fora do stack, esconder o scratchpad ao trocar de workspace)
 - `shell/shell.luau` - perfil do OmniShell (tema e widgets da barra)
 - `shell/.luaurc` - config do linter Luau para o shell
+- `shell/themes/flexoki.luau` - paleta Flexoki (claro e escuro) para a barra; ativa com `theme = "flexoki"` no `shell.luau`
 - `shell/widgets/clock/` - copia editada do widget do relogio (largura reservada para formato 24h)
 - `shell/widgets/omniwm/` - copia editada do widget do OmniWM (icone centralizado)
 - `omniwm-config.d.luau` - tipos Luau para o editor (gerado pelo app, fora do git)
@@ -79,5 +80,6 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 - `Option+1..0` e `Option+Tab` ficam em `init.luau`: eles escondem o scratchpad aberto antes de trocar de workspace. Em `settings.luau` esses IDs ficam `Unassigned`. Troca pela barra ou pela palette nao esconde o scratchpad.
 - `Option+N` no workspace atual volta ao anterior (feito em `init.luau`).
 - `Option+Setas` fica livre para navegar por palavras no texto. `Right Option+C` digita a cedilha: o atalho de centralizar usa so o Option esquerdo.
-- Gaps iguais ao Niri: `gaps.size = 5`, `gaps.outer` = 5 em `left`, `right` e `bottom` e 35 em `top` (30 da barra de menus do macOS, que o OmniWM desconta, + 5), `niri.edgeGaps = false`, `gaps.fullscreenUsesOuterGaps = true`. Com `edgeGaps = true` a borda soma o gap externo e o interno.
+- Gaps iguais ao Niri: `gaps.size = 5`, `gaps.outer` = 5 nos quatro lados, `niri.edgeGaps = false`, `gaps.fullscreenUsesOuterGaps = true`. Com `edgeGaps = true` a borda soma o gap externo e o interno.
 - Widgets em `shell/widgets/` substituem os de `shell/default/` e nao recebem as atualizacoes do app.
+- Depois de um restart, o OmniWM pode contar a barra de menus do macOS (30 px) no gap de cima. `omniwmctl command toggle-workspace-bar` duas vezes atualiza a medida.

@@ -1,7 +1,7 @@
 return {
     profiles = {
         default = {
-            theme = "catppuccin",
+            theme = "flexoki",
             center = {
                 "media",
                 "weather",
