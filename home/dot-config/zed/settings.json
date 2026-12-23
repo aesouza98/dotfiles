@@ -112,7 +112,8 @@
     "enable_feedback": false,
     "threads_sidebar": {
       "position": "right",
-      "auto_open": false
+      "auto_open": false,
+      "default_width": 200
     },
     "dock": "right",
     "profiles": {
@@ -144,6 +145,7 @@
   "session": {
     "trust_all_worktrees": true,
   },
+  "unstable.ui_density": "compact",
   "ui_font_size": 15,
   "buffer_font_family": "JetBrainsMono Nerd Font Mono",
   "buffer_font_size": 13,

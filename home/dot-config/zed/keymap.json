@@ -63,7 +63,7 @@
   {
     "context": "Workspace",
     "bindings": {
-      "ctrl-~": "workspace::NewCenterTerminal"
+      "ctrl-`": "workspace::NewCenterTerminal"
     }
   },
   // fullscreen terminal: open and zoom
@@ -230,6 +230,18 @@
     "use_key_equivalents": true,
     "bindings": {
       "cmd-alt-t": "agent::OpenActiveThreadAsMarkdown"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-~": "terminal_panel::Toggle"
+    }
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-`": "terminal_panel::Toggle"
     }
   }
 ]
