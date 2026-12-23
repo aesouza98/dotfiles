@@ -167,7 +167,7 @@ local settings: OmniWMSettings = {
         edgeNavigationInterval = 1.5,
         followsMouse = true,
         followsMouseOnlyFullyVisible = true,
-        followsWindowToMonitor = false,
+        followsWindowToMonitor = true,
         lockModifier = "off",
         moveCrossesMonitorAtEdge = false,
         moveMouseToFocusedWindow = false,
@@ -315,7 +315,7 @@ local settings: OmniWMSettings = {
             id = "assignFocusedWindowToScratchpad.10",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+1",
             id = "switchWorkspace.0",
         },
         {
@@ -323,7 +323,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.0",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+2",
             id = "switchWorkspace.1",
         },
         {
@@ -331,7 +331,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.1",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+3",
             id = "switchWorkspace.2",
         },
         {
@@ -339,7 +339,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.2",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+4",
             id = "switchWorkspace.3",
         },
         {
@@ -347,7 +347,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.3",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+5",
             id = "switchWorkspace.4",
         },
         {
@@ -355,7 +355,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.4",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+6",
             id = "switchWorkspace.5",
         },
         {
@@ -363,7 +363,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.5",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+7",
             id = "switchWorkspace.6",
         },
         {
@@ -371,7 +371,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.6",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+8",
             id = "switchWorkspace.7",
         },
         {
@@ -379,7 +379,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.7",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+9",
             id = "switchWorkspace.8",
         },
         {
@@ -387,7 +387,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspace.8",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+0",
             id = "switchWorkspace.9",
         },
         {
@@ -467,7 +467,7 @@ local settings: OmniWMSettings = {
             id = "moveToWorkspaceSlot.9",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Tab",
             id = "workspaceBackAndForth",
         },
         {

@@ -5,7 +5,7 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 ## Arquivos
 
 - `settings.luau` - config principal (layouts, workspaces, atalhos, regras de app), compartilhada com a janela de Settings
-- `init.luau` - atalhos e eventos com codigo (workspace para o outro monitor, janela para fora do stack, esconder o scratchpad ao trocar de workspace)
+- `init.luau` - atalhos e eventos com codigo (workspace para o outro monitor, janela para fora do stack)
 - `shell/shell.luau` - perfil do OmniShell (tema e widgets da barra)
 - `shell/.luaurc` - config do linter Luau para o shell
 - `shell/themes/flexoki.luau` - paleta Flexoki (claro e escuro) para a barra; ativa com `theme = "flexoki"` no `shell.luau`
@@ -21,9 +21,9 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 
 | Atalho | Acao |
 |---|---|
-| `Option+1..9` / `Option+0` | foca workspace 1..9 / 10 (`init.luau`) |
+| `Option+1..9` / `Option+0` | foca workspace 1..9 / 10 |
 | `Option+Shift+1..9` / `Option+Shift+0` | move a janela para o workspace 1..9 / 10 |
-| `Option+Tab` | volta ao workspace anterior (`init.luau`) |
+| `Option+Tab` | volta ao workspace anterior |
 | `Option+Shift+Tab` | move o workspace para o outro monitor (`init.luau`) |
 
 ### Janelas
@@ -70,6 +70,7 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 - `windowSwitcher.optionTab` fica `disabled` para liberar o `Option+Tab`.
 - O Quake Terminal fica sem atalho: `Left Option+Grave` e do scratchpad.
 - `gestures.fingerCount = 4` libera o toque de 3 dedos para o middle click do Vorssaint. `scrollEnabled` controla o trackpad e o scroll com modificador juntos.
+- `focus.followsWindowToMonitor = true`: mover janela ou coluna para outro workspace troca para ele e mantem o foco.
 - `gestures.mouseResizeModifier = "off"`: mover e redimensionar com Option+arrastar ficam com o Vorssaint.
 - `niri.showSharedEdgePreviews = true` mostra a parte da janela na borda entre os dois monitores. Exige a permissao de Screen Recording.
 - Todos os workspaces usam `layoutType = "default"`. `general.defaultLayoutType` define o layout.
@@ -77,8 +78,8 @@ Config do OmniWM (window manager do macOS). O OmniWM recarrega os arquivos ao sa
 - `niri.centerFocusedColumn = "never"`: a coluna em foco nao vai para o centro. `Left Option+C` centraliza.
 - `focus.followsMouseOnlyFullyVisible = true`: o foco pelo mouse ignora janelas parcialmente visiveis.
 - `general.systemHyperTrigger = "None"`: o Hyper (Caps Lock) fica com o Super key do Vorssaint.
-- `Option+1..0` e `Option+Tab` ficam em `init.luau`: eles escondem o scratchpad aberto antes de trocar de workspace. Em `settings.luau` esses IDs ficam `Unassigned`. Troca pela barra ou pela palette nao esconde o scratchpad.
-- `Option+N` no workspace atual volta ao anterior (feito em `init.luau`).
+- `general.workspaceAutoBackAndForth = true`: `Option+N` no workspace atual volta ao anterior.
+- O scratchpad aberto segue a troca de workspace (comportamento padrao do OmniWM).
 - `Option+Setas` fica livre para navegar por palavras no texto. `Right Option+C` digita a cedilha: o atalho de centralizar usa so o Option esquerdo.
 - Gaps iguais ao Niri: `gaps.size = 5`, `gaps.outer` = 5 nos quatro lados, `niri.edgeGaps = false`, `gaps.fullscreenUsesOuterGaps = true`. Com `edgeGaps = true` a borda soma o gap externo e o interno.
 - Widgets em `shell/widgets/` substituem os de `shell/default/` e nao recebem as atualizacoes do app.
