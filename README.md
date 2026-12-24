@@ -14,7 +14,7 @@ Personal dotfiles for macOS and Linux, managed with GNU Stow.
 1. Install GNU Stow and the tools used by the config:
 
 ```sh
-brew install stow eza fd ripgrep bat zoxide fzf lazygit helix neovim
+brew install stow eza fd ripgrep bat zoxide fzf lazygit helix neovim deja
 ```
 
 2. Clone the repo:
