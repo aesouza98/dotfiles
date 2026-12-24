@@ -26,6 +26,9 @@ source "$ZDOTDIR/utils.zsh"
 # aws wrapper
 source "$ZDOTDIR/aws.zsh"
 
+# terragrunt
+source "$ZDOTDIR/terragrunt.zsh"
+
 # history
 source "$ZDOTDIR/history.zsh"
 
